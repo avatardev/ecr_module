@@ -6,7 +6,6 @@ import 'package:usb_serial/usb_serial.dart';
 import 'src/ecr_service.dart';
 import 'src/payment_service_ecr.dart';
 import 'src/edc_response.dart';
-import 'src/ecr_utils.dart';
 import 'src/transaction_data.dart';
 
 typedef EcrTransactionExecutor =

@@ -1,6 +1,6 @@
 name: ecr_module
 description: "A new Flutter project."
-version: 1.0.0
+version: 1.1.0
 homepage:
 
 environment:
@@ -10,12 +10,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  usb_serial: ^0.5.2
+  usb_serial: ^0.6.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

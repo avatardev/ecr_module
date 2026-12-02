@@ -233,7 +233,7 @@ class PaymentServiceEcr extends EcrService {
 
   @override
   Future<Stream<Uint8List>?> createPaymentFlazzCard({
-    required devicePort,
+    required UsbPort devicePort,
     required double amount,
   }) {
     return _sendMessage(

@@ -1,3 +1,5 @@
+// ignore_for_file: avoid_print
+
 import 'package:ecr_module/ecr_module.dart';
 
 void main() {
